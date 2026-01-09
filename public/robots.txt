@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nails-e67b4067.zappy5.app/sitemap.xml

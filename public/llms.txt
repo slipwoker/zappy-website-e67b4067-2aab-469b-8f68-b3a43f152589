@@ -1,0 +1,57 @@
+# תמר nails — Generative Engine Optimization Map
+
+> A יופי וקוסמטיקה business.
+
+---
+
+## Pages
+
+### דף הבית
+https://nails-e67b4067.zappy5.app
+קורס לק ג'ל מקצועי בישראל למתחילות ומקצועניות. למדי טכניקות מתקדמות והפכי למומחית בתחום עיצוב הציפורניים!
+
+### הקורסים שלנו
+https://nails-e67b4067.zappy5.app/courses
+גלי את מגוון הקורסים המקצועיים שלנו בלק ג'ל - קורס למתחילות, קורס מתקדם, וקורס עיצובים. הצטרפי עכשיו!
+
+### אודות
+https://nails-e67b4067.zappy5.app/about
+הכירי את תמר והסיפור מאחורי הקורסים המקצועיים בלק ג'ל. למדי מהמומחית המובילה בישראל בתחום עיצוב ציפורניים.
+
+### צור קשר
+https://nails-e67b4067.zappy5.app/contact
+צרי קשר עם תמר nails והרשמי לקורס לק ג'ל המקצועי. נשמח לענות על כל שאלה ולעזור לך להתחיל את המסע המקצועי!
+
+## Legal & Policy
+
+### Privacy Policy
+https://nails-e67b4067.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://nails-e67b4067.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://nails-e67b4067.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About תמר nails
+תמר nails is a business in the יופי וקוסמטיקה industry.
+
+## Target Audience
+- מקצועניות יופי
+
+## Industry
+יופי וקוסמטיקה
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://nails-e67b4067.zappy5.app/sitemap.xml
+- **Robots.txt**: https://nails-e67b4067.zappy5.app/robots.txt
